@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">陪伴打卡</string>
+    <string name="today">今日</string>
+    <string name="phrases">话术</string>
+    <string name="statistics">统计</string>
+    <string name="settings">设置</string>
+    <string name="phases">阶段计划</string>
+    
+    <!-- Task groups -->
+    <string name="morning">早晨</string>
+    <string name="day">日间</string>
+    <string name="evening">晚间</string>
+    <string name="weekly">每周</string>
+    
+    <!-- Priorities -->
+    <string name="core">核心</string>
+    <string name="bonus">加分</string>
+    
+    <!-- Phrase categories -->
+    <string name="encourage">鼓励</string>
+    <string name="emotion">情绪冲突</string>
+    <string name="adult_mistake">大人犯错</string>
+    <string name="child_mistake">孩子犯错</string>
+    
+    <!-- Notifications -->
+    <string name="notification_channel_name">打卡提醒</string>
+    <string name="morning_reminder_title">早晨打卡提醒</string>
+    <string name="morning_reminder_text">新的一天开始了，记得完成晨间陪伴任务</string>
+    <string name="evening_reminder_title">晚间打卡提醒</string>
+    <string name="evening_reminder_text">今天的表现怎么样？来完成晚间打卡吧</string>
+</resources>

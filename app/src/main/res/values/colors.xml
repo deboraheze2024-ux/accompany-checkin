@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#FFFF8A65</color>
+    <color name="primary_variant">#FFFFAB91</color>
+    <color name="secondary">#FF81C784</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#FFFFFAF5</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surface_variant">#FFFFF3E0</color>
+    
+    <!-- Text Colors -->
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="on_background">#FF424242</color>
+    <color name="on_surface">#FF424242</color>
+    <color name="on_surface_variant">#FF757575</color>
+    
+    <!-- Task Priority Colors -->
+    <color name="core_task">#FFFFB74D</color>
+    <color name="bonus_task">#FFE0E0E0</color>
+    
+    <!-- Status Colors -->
+    <color name="completed">#FF81C784</color>
+    <color name="pending">#FFE0E0E0</color>
+    
+    <!-- Phase Colors -->
+    <color name="phase_in_progress">#FFFF8A65</color>
+    <color name="phase_completed">#FF81C784</color>
+    <color name="phase_pending">#FFE0E0E0</color>
+</resources>
